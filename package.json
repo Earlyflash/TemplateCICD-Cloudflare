@@ -1,0 +1,16 @@
+{
+  "name": "template-cicd-cloudflare",
+  "private": true,
+  "description": "Static Hello World for Cloudflare Pages",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "dev": "wrangler pages dev public",
+    "deploy": "wrangler pages deploy public",
+    "check": "node -e \"require('fs').accessSync('public/index.html'); console.log('public/index.html OK')\""
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}

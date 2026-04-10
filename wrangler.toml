@@ -1,0 +1,9 @@
+# Cloudflare Pages — link this repo in the dashboard; builds and deploys run there.
+# Local preview: npm run dev
+# Manual deploy: npm run deploy (requires: npx wrangler login)
+
+name = "template-cicd-cloudflare"
+compatibility_date = "2026-04-01"
+
+# Static assets served by Pages (matches dashboard "Build output directory": public)
+pages_build_output_dir = "public"
